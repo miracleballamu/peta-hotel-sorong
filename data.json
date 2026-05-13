@@ -1,0 +1,186 @@
+[
+  {
+    "nama_hotel": "New Waigeo Hotel",
+    "alamat": "Jl. Yos. Sudarso",
+    "latitude": -0.868837,
+    "longitude": 131.246806,
+    "bintang": 1,
+    "budget": "Rp200rb - Rp300rb"
+  },
+  {
+    "nama_hotel": "Hotel Rylich Panorama",
+    "alamat": "Jl. Sam. Ratulangi",
+    "latitude": -0.869165,
+    "longitude": 131.252591,
+    "bintang": 3,
+    "budget": "Rp500rb - Rp2jt"
+  },
+  {
+    "nama_hotel": "Hotel Lovensia",
+    "alamat": "Jl. Raja Ampat",
+    "latitude": -0.870282,
+    "longitude": 131.251677,
+    "bintang": 1,
+    "budget": "Rp200rb - Rp300rb"
+  },
+  {
+    "nama_hotel": "Hotel Belagri 2",
+    "alamat": "Jl. Raja Ampat",
+    "latitude": -0.870453,
+    "longitude": 131.251781,
+    "bintang": 2,
+    "budget": "Rp300rb - Rp500rb"
+  },
+  {
+    "nama_hotel": "Hotel Royal Mamberamo",
+    "alamat": "Jl. Sam. Ratulangi",
+    "latitude": -0.871497,
+    "longitude": 131.250847,
+    "bintang": 3,
+    "budget": "Rp500rb - Rp600rb"
+  },
+  {
+    "nama_hotel": "Hotel Belagri 1",
+    "alamat": "Jl. Merapi",
+    "latitude": -0.873043,
+    "longitude": 131.254991,
+    "bintang": 4,
+    "budget": "Rp500rb - Rp800rb"
+  },
+  {
+    "nama_hotel": "Hotel Tulip",
+    "alamat": "Jl. Yos. Sudarso",
+    "latitude": -0.874675,
+    "longitude": 131.244735,
+    "bintang": 1,
+    "budget": "Rp100rb - Rp300rb"
+  },
+  {
+    "nama_hotel": "Hotel Indah",
+    "alamat": "Jl. Yos. Sudarso",
+    "latitude": -0.875475,
+    "longitude": 131.244078,
+    "bintang": 2,
+    "budget": "Rp200rb - Rp300rb"
+  },
+  {
+    "nama_hotel": "Hotel Marina Mamberamo",
+    "alamat": "Jl. Yos. Sudarso",
+    "latitude": -0.875693,
+    "longitude": 131.243985,
+    "bintang": 3,
+    "budget": "Rp700rb - Rp800rb"
+  },
+  {
+    "nama_hotel": "Hotel Mariat",
+    "alamat": "Jl. Ahmad Yani",
+    "latitude": -0.882418,
+    "longitude": 131.27458,
+    "bintang": 3,
+    "budget": "Rp300rb - Rp500rb"
+  },
+  {
+    "nama_hotel": "Hotel Paparise Manise",
+    "alamat": "Jl. Jend. Sudirman",
+    "latitude": -0.882272,
+    "longitude": 131.264513,
+    "bintang": 2,
+    "budget": "Rp100rb - Rp250rb"
+  },
+  {
+    "nama_hotel": "Hotel Citra",
+    "alamat": "Jl. Jend. Sudirman",
+    "latitude": -0.884878,
+    "longitude": 131.267433,
+    "bintang": 0,
+    "budget": "Rp100rb - Rp200rb"
+  },
+  {
+    "nama_hotel": "Hotel Misol",
+    "alamat": "Jl. Matoa",
+    "latitude": -0.888577,
+    "longitude": 131.273532,
+    "bintang": 0,
+    "budget": "Rp200rb - Rp300rb"
+  },
+  {
+    "nama_hotel": "Swiss-Belhotel",
+    "alamat": "Jl. Jenderal Sudirman",
+    "latitude": -0.889426,
+    "longitude": 131.274964,
+    "bintang": 4,
+    "budget": "Rp800rb - Rp4jt"
+  },
+  {
+    "nama_hotel": "Hotel Darefan",
+    "alamat": "Jl. Selat Morotai",
+    "latitude": -0.887725,
+    "longitude": 131.289397,
+    "bintang": 2,
+    "budget": "Rp400rb - Rp750rb"
+  },
+  {
+    "nama_hotel": "Vega Prime Hotel",
+    "alamat": "Jl. Frans Kaisiepo",
+    "latitude": -0.886616,
+    "longitude": 131.292619,
+    "bintang": 4,
+    "budget": "Rp600rb - Rp2jt"
+  },
+  {
+    "nama_hotel": "Aston Hotel",
+    "alamat": "Jl. Basuki Rahmat",
+    "latitude": -0.88884,
+    "longitude": 131.29317,
+    "bintang": 4,
+    "budget": "Rp700rb - Rp2jt"
+  },
+  {
+    "nama_hotel": "Guardian Family Hotel",
+    "alamat": "Jl. Basuki Rahmat",
+    "latitude": -0.889633,
+    "longitude": 131.29434,
+    "bintang": 2,
+    "budget": "Rp300rb - Rp450rb"
+  },
+  {
+    "nama_hotel": "Fave Hotel",
+    "alamat": "Jl. Basuki Rahmat",
+    "latitude": -0.889229,
+    "longitude": 131.298494,
+    "bintang": 3,
+    "budget": "Rp500rb - Rp900rb"
+  },
+  {
+    "nama_hotel": "Hotel Klabra",
+    "alamat": "Jl. Basuki Rahmat",
+    "latitude": -0.889943,
+    "longitude": 131.311861,
+    "bintang": 0,
+    "budget": "Rp100rb - Rp250rb"
+  },
+  {
+    "nama_hotel": "Hotel Mustika",
+    "alamat": "Jl. Tj. Malinda",
+    "latitude": -0.885892,
+    "longitude": 131.320094,
+    "bintang": 1,
+    "budget": "Rp150rb - Rp250rb"
+  },
+  {
+    "nama_hotel": "The Luxio Hotel",
+    "alamat": "Jl. Raja Ampat",
+    "latitude": -0.904002,
+    "longitude": 131.323717,
+    "bintang": 3,
+    "budget": "Rp400rb - Rp900rb"
+  },
+  {
+    "nama_hotel": "Kyriad M Hotel",
+    "alamat": "Jl. Sungai Maruni",
+    "latitude": -0.885897,
+    "longitude": 131.322705,
+    "bintang": 3,
+    "budget": "Rp500rb - Rp700rb"
+  }
+]
